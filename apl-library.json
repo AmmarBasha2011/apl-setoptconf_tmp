@@ -1,20 +1,20 @@
 {
-  "name": "setoptconf_tmp",
-  "package": "setoptconf-tmp",
-  "version": "1.0.0",
-  "title": "مكتبة setoptconf_tmp — مكتبة setoptconf للغة APL للغة APL",
-  "description": "مكتبة setoptconf للغة APL. كلمات عربية للغة APL تلف حزمة setoptconf.",
-  "entry": "setoptconf_tmp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "setoptconf-tmp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "setoptconf_tmp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-setoptconf_tmp"
+ "name": "setoptconf_tmp",
+ "package": "setoptconf-tmp",
+ "version": "1.0.0",
+ "title": "مكتبة setoptconf_tmp للغة APL",
+ "description": "مكتبة setoptconf للغة APL. كلمات عربية للغة APL تلف حزمة setoptconf.",
+ "entry": "setoptconf_tmp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "setoptconf-tmp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "setoptconf_tmp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-setoptconf_tmp"
 }
